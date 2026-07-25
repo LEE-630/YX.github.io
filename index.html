@@ -186,8 +186,10 @@
 
         .scroll-progress-track {
             position: absolute;
-            inset: auto 2rem 1rem auto;
-            width: 120px;
+            left: 0rem;
+            right: 0rem;
+            bottom: -0.05rem;
+            
             height: 4px;
             border-radius: 999px;
             background-color: rgba(37, 99, 235, 0.08);
@@ -441,12 +443,13 @@
         /* --- Skills Section --- */
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.75rem;
             margin-top: 2rem;
         }
 
         .skills-column {
+            min-width: 0;
             border-radius: 24px;
             padding: 1.75rem 1.8rem;
             background: #ffffff;
@@ -658,7 +661,8 @@
 
         .proj-card-links {
             display: flex;
-            gap: 0.5rem;
+            gap: 1rem;
+
         }
 
         .proj-icon-btn {
@@ -768,34 +772,15 @@
             <div class="hero-left reveal">
                 <div class="status-badge"><span class="status-dot"></span> Available for Internships · 2026</div>
                 <h1>Lee<br>Yun Xiang</h1>
-                <p>An elite Information Technology student at Multimedia University. I build high-performance web systems, integrate advanced AI functionality, and engineer robust digital infrastructures.</p>
-                <div class="hero-actions">
+                
+                <div class="hero-actions ">
                     <a href="https://github.com/LEE-630?tab=repositories" class="btn">GitHub</a>
                     <a href="https://www.linkedin.com/in/yun-xiang-lee-694ab835a/" class="btn">LinkedIn</a>
-                    <a href="#" class="btn btn-primary">Resume PDF ↗</a>
+                    <a href="#" class="btn btn-primary">Resume PDF ↗ More details</a>
                 </div>
             </div>
             <div class="hero-right reveal">
-                <div class="photo-frame hero-photo-frame">
-                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-                    <img src="" alt="Lee Yun Xiang headshot">
-                    <div class="frame-placeholder-text">Add Profile Photo<br>800 × 600px · JPG / PNG</div>
-                </div>
-                <div class="stat-box">
-                    <h2>Consecutive</h2>
-                    <div class="stat-label">GPA Achievement</div>
-                    <p>Dean's List Award recipient across all academic semesters.</p>
-                </div>
-                <div class="stat-box">
-                    <h2>AI + Web</h2>
-                    <div class="stat-label">Core Focus</div>
-                    <p>Shipped award-winning smart full-stack systems and automated logical architectures.</p>
-                </div>
-                <div class="stat-box">
-                    <h2>Infrastructure</h2>
-                    <div class="stat-label">Minor & Competency</div>
-                    <p>Hands-on configurations in networking topology and secure system environments.</p>
-                </div>
+                <p>Hey there! I'm passionate about technology and innovation. I'm an IT student at Multimedia University, where I focus on building high-performance web systems, integrating advanced AI functionality, and engineering robust digital infrastructures.</p>
             </div>
         </section>
 
@@ -805,7 +790,7 @@
             <div class="skills-grid reveal">
                 <div class="skills-column">
                     <h4>Languages</h4>
-                    <ul><li>PHP</li><li>SQL</li><li>C++</li></ul>
+                    <ul><li>PHP</li><li>SQL</li><li>C++</li><li>Python</li></ul>
                 </div>
                 <div class="skills-column">
                     <h4>Web & Frameworks</h4>
@@ -848,11 +833,6 @@
                 <!-- Left Profile Card: Academic Program -->
                 <div class="edu-profile-card reveal">
                     <div class="edu-header-row">
-                        <div class="photo-frame edu-logo-frame">
-                            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-                            <img src="" alt="Multimedia University logo">
-                            <div class="frame-placeholder-text">Logo</div>
-                        </div>
                         <div>
                             <div class="edu-years">2024 — 2026</div>
                             <h3>Diploma in<br>Information Technology</h3>
@@ -877,7 +857,7 @@
         </section>
 
         <!-- SECTION 03: PROJECTS & EXPERIENCES (CHRONOLOGICAL TIMELINE FORMAT) -->
-        <div class="section-index reveal"><span>03</span><span>Engineering & Professional Timeline</span></div>
+        <div class="section-index reveal"><span>03</span><span>My Projects & Timeline</span></div>
         <section id="projects">
             <div class="proj-timeline">
                 
@@ -889,7 +869,7 @@
                             <div class="proj-card-header">
                                 <div class="proj-card-links">
                                     <a href="#" class="proj-icon-btn" title="Award Details">🏆</a>
-                                    <a href="#" class="proj-icon-btn" title="Live Demo">↗</a>
+                                    <a href="#" class="proj-icon-btn" title="Live Demo">↗ More details</a>
                                 </div>
                                 <h3>AI-FOOTFIT: Intelligent Shoe Shopping</h3>
                             </div>
@@ -915,13 +895,13 @@
                         <div class="proj-card-v2">
                             <div class="proj-card-header">
                                 <div class="proj-card-links">
-                                    <a href="https://www.credly.com/go/dS608csj" target="_blank" class="proj-icon-btn" title="Verify Credentials">↗</a>
+                                    <a href="https://www.credly.com/go/dS608csj" target="_blank" class="proj-icon-btn" title="Verify Credentials">↗ More details</a>
                                 </div>
                                 <h3>AWS Academy Graduate Competency</h3>
                             </div>
                             <div class="photo-frame proj-media-frame">
                                 <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-                                <img src="mages/AWS_Academy_Graduate_Cloud_Training_Badge.jpg" alt="AWS Academy Badge preview">
+                                <img src="images/AWS_Academy_Graduate_Cloud_Training_Badge.jpg" alt="AWS Academy Badge preview">
                             </div>
                             <p><strong>Cloud Foundations.</strong> Successfully validated 20 hours of extensive enterprise cloud infrastructure training spanning compute networks, access environments, and secure storage deployment structures.</p>
                             <div class="proj-card-tags">
